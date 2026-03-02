@@ -1,27 +1,4 @@
 
-<ul>
-<li>Visual Studio</li>
-<li>Swagger</li>
-<li>Postman</li>
-</ul>
-
-<b>Solution -> Add new project -> ASP.NET Core Web API</b>
-
-<ul>
-<li> WebApi</li>
-</ul>
-
-<b>Solution -> Add new project -> Class Library</b>
-
-<ul>
-<li>Entities</li>
-<li>Repositories</li>
-<li>Services</li>
-<li>Presentation</li>
-</ul>
-
-<b>Tools -> NuGet Package Manager -> Package Manager Console</b>
-
 <h3> WEB API</h3>
 
 <b>Package References</b>
@@ -82,5 +59,6 @@
 </ul>
 
 <b>Project References</b> -> Entities,Repositories
+
 
 
