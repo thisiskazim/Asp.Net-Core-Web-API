@@ -1,9 +1,3 @@
-<h3>StoreApp Project Scheme</h3>
-
-<img src=".\assets\AspNetCoreWebApi.png" alt="" width="640" height="320">
-<br/>
-
-<b>Technologies Used</b>
 
 <ul>
 <li>Visual Studio</li>
@@ -88,4 +82,5 @@
 </ul>
 
 <b>Project References</b> -> Entities,Repositories
+
 
